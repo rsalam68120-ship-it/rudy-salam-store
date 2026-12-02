@@ -1,0 +1,13 @@
+{
+  "name": "rudy-salam-store-v3",
+  "version": "3.0.0",
+  "description": "RUDY SALAM STORE - Top Up Game Termurah",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "cors": "^2.8.5",
+    "dotenv": "^0.16.4",
+    "express": "^4.19.2"
+  }
+}
