@@ -7,7 +7,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 const NAMA_TOKO = "RUDY SALAM STORE";
-const WA_ADMIN = "6281234567890";
+const WA_ADMIN = "62882007650475";
 const PATZ_API_ID = process.env.PATZ_API_ID || "";
 const PATZ_API_KEY = process.env.PATZ_API_KEY || "";
 const PRODUK = {
